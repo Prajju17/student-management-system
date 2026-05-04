@@ -1,0 +1,66 @@
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee
+         http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd"
+         version="3.1">
+
+    <servlet>
+        <servlet-name>TestServlet</servlet-name>
+        <servlet-class>servlet.TestServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>TestServlet</servlet-name>
+        <url-pattern>/test</url-pattern>
+    </servlet-mapping>
+
+	<servlet>
+    	<servlet-name>AddStudentServlet</servlet-name>
+    	<servlet-class>servlet.AddStudentServlet</servlet-class>
+	</servlet>
+
+	<servlet-mapping>
+    	<servlet-name>AddStudentServlet</servlet-name>
+    	<url-pattern>/addStudent</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+    	<servlet-name>ViewStudentsServlet</servlet-name>
+    	<servlet-class>servlet.ViewStudentsServlet</servlet-class>
+	</servlet>
+
+	<servlet-mapping>
+    	<servlet-name>ViewStudentsServlet</servlet-name>
+    	<url-pattern>/viewStudents</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+	    <servlet-name>DeleteStudentServlet</servlet-name>
+	    <servlet-class>servlet.DeleteStudentServlet</servlet-class>
+	</servlet>
+	
+	<servlet-mapping>
+	    <servlet-name>DeleteStudentServlet</servlet-name>
+	    <url-pattern>/deleteStudent</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+	    <servlet-name>EditStudentServlet</servlet-name>
+	    <servlet-class>servlet.EditStudentServlet</servlet-class>
+	</servlet>
+	
+	<servlet-mapping>
+	    <servlet-name>EditStudentServlet</servlet-name>
+	    <url-pattern>/editStudent</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+	    <servlet-name>UpdateStudentServlet</servlet-name>
+	    <servlet-class>servlet.UpdateStudentServlet</servlet-class>
+	</servlet>
+	
+	<servlet-mapping>
+	    <servlet-name>UpdateStudentServlet</servlet-name>
+	    <url-pattern>/updateStudent</url-pattern>
+	</servlet-mapping>
+</web-app>

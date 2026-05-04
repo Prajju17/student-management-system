@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	<style>
+		body { font-family: Arial; background-color: #f4f6f8; text-align: center; }
+		form { background: white; padding: 20px; display: inline-block; margin-top: 50px; border-radius: 8px; }
+		input { padding: 8px; margin: 10px; }
+		button { padding: 10px 20px; background: #333; color: white; border: none; cursor: pointer; }
+	</style>
+	<form action="addStudent" method="post">
+		ID: <input type="number" name="id"><br><br>
+		Name: <input type="text" name="name"><br><br>
+		Marks: <input type="number" name="marks"><br><br>
+		
+		<button type="submit">Add Student</button>
+	</form>
+	
+	<br>
+	<a href="viewStudents">View Students</a>
+</body>
+</html>
